@@ -77,13 +77,15 @@
     computed only from two of the app's own snapshots of YouTube data. They are labeled in the message as the app's calculations, not
     YouTube metrics, and no outside data is combined with them.</li>
     <li><strong>Optional report file:</strong> the weekly message may include the same report as an attached text file, containing only the
-    categories above, with local file paths removed.</li>
+    categories above; error messages and local file paths are left out (only the type of each failure is listed).</li>
     <li><strong>Never sent:</strong> OAuth tokens or other credentials, the webhook address, Google account information, information about
     any other person or channel, or raw error messages.</li>
     <li><strong>Retention and deletion in Discord:</strong> the app records every Discord message that contains YouTube data and automatically
-    deletes it from the Discord channel, together with its attachment, within 30 days of posting (currently after 29 days). The copy kept in
-    the app's local delivery queue is removed within the same 30 days. The owner can delete all such messages at once at any time;
-    revoking the webhook in the app deletes them first. Discord processes the messages under the
+    deletes it from the Discord channel, together with its attachment, within 30 days &mdash; counted from when the message was posted or from
+    when the oldest YouTube data in it was retrieved, whichever is earlier (currently after 25 days). Data that is already too old is not sent
+    to Discord. If the app cannot confirm that such a message was delivered, it does not resend it and warns the owner to check the channel
+    and delete it by hand; it also warns the owner if a deletion is overdue. The copy kept in the app's local delivery queue is removed within
+    the same 30 days. The owner can delete all such messages at once at any time; revoking the webhook in the app deletes them first. Discord processes the messages under the
     <a href="https://discord.com/privacy">Discord Privacy Policy</a>, which says Discord may keep some deleted content for a limited time
     (for example for safety or legal reasons).</li>
     <li>The owner can turn the notifications off, turn off the YouTube data in them, or revoke the webhook at any time.</li>
