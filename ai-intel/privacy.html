@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — AI Intel Channel Uploader</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <h1>Privacy Policy</h1>
+  <p class="tag">AI Intel Channel Uploader · Last updated: December 3, 2026</p>
+</header>
+<main>
+  <h2>1. Who we are</h2>
+  <p><strong>AI Intel Channel Uploader</strong> ("the app") is a private desktop tool that the owner of one YouTube channel
+  (channel ID <code>UC2H2G2LBXqgFbKrFRccnHSQ</code>, a Traditional Chinese channel about AI news and free tools)
+  runs on their own Windows computer to publish that channel's videos.
+  The app is used only by the channel owner. It does not offer sign-in to, and does not collect data from, any other person.</p>
+
+  <h2>2. Google user data the app accesses</h2>
+  <p>With the channel owner's consent through Google OAuth, the app uses the YouTube API Services with these permissions:</p>
+  <ul>
+    <li><code>youtube.upload</code> — upload the channel's own videos, always as <em>private</em>, with their title, description,
+    tags and settings, and set the custom thumbnail of those videos;</li>
+    <li><code>youtube.force-ssl</code> — read the authorized channel's ID and name and the status, processing details and statistics
+    of the channel's own videos (to confirm the correct channel, avoid duplicate uploads and check that processing succeeded), and
+    set a scheduled publish time on the channel's own, already-uploaded private video. The app does not use this permission to delete
+    videos, make a video public immediately, edit comments, or change any other video or setting;</li>
+    <li><code>yt-analytics.readonly</code> — read aggregate YouTube Analytics reports (for example views) for the owner's channel and
+    its own videos, for a weekly summary that only the owner reads.</li>
+  </ul>
+  <p>The app does not access Gmail, Google Drive, contacts, location, payment information or any other Google service,
+  and it never reads the Google account password or browser cookies.</p>
+
+  <h2>3. How the data is used</h2>
+  <p>The data is used only to provide the app's publishing features for the owner's channel: uploading videos, confirming that an
+  upload went to the right channel, scheduling the release, and showing the owner how the videos perform.
+  The data is not used for advertising, is not sold, and is not used to train AI or machine-learning models.</p>
+
+  <h2>4. Storage and security</h2>
+  <p>OAuth tokens are stored only on the owner's computer, outside the project folder, encrypted with Windows Data Protection (DPAPI).
+  Upload records (video ID, title, status, scheduled time, file hashes) are kept in a local database on the same computer.
+  Google user data is sent only to Google's own APIs. The app has no backend server of its own.</p>
+
+  <h2>5. Other services the app contacts</h2>
+  <p>None of the services below receives Google user data (OAuth tokens, channel or account information, video statistics or
+  Analytics reports).</p>
+  <ul>
+    <li><strong>Public news and project sources.</strong> To research and fact-check each video, the app downloads public pages from
+    official sources (for example OpenAI, Google, Anthropic and GitHub, including the public GitHub API). These are ordinary page requests;
+    no user data is sent.</li>
+    <li><strong>Anthropic (Claude Code).</strong> Scripts are drafted and checked by Claude Code running under the owner's own Claude
+    account. Only the public source texts and the draft script are sent; no Google user data is included.</li>
+    <li><strong>Local processing.</strong> Voice synthesis, speech recognition and video rendering run locally on the owner's computer.</li>
+  </ul>
+
+  <h2>6. Sharing</h2>
+  <p>We do not sell Google user data and do not share, transfer or disclose it to any third party.
+  Videos and their metadata are, by design, published on YouTube by the channel owner.</p>
+
+  <h2>7. Retention and deletion</h2>
+  <p>Local upload records are kept so the app can avoid duplicate uploads. YouTube statistics and YouTube Analytics data are kept on the
+  owner's computer for no longer than 30 days: weekly reports and statistics snapshots that contain YouTube figures are deleted
+  automatically after 30 days.
+  The owner can delete the local tokens and database at any time, and can revoke the app's access at
+  <a href="https://myaccount.google.com/permissions">Google Account → Third-party access</a>.
+  After revocation the app can no longer access the channel, and the owner deletes the locally stored YouTube data within 7 days.
+  Deleting data in the app does not delete anything on YouTube itself.</p>
+
+  <h2>8. YouTube API Services</h2>
+  <p>The app uses YouTube API Services. By using it you agree to the
+  <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google's handling of data is described in the
+  <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+  The app's use and transfer of information received from Google APIs adheres to the
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+  including the Limited Use requirements.</p>
+
+  <h2>9. This website</h2>
+  <p>This website is a static page hosted on GitHub Pages. It has no sign-in, no forms, no analytics and sets no cookies.
+  GitHub may log basic technical data (such as IP addresses) as described in the
+  <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+
+  <h2>10. Children</h2>
+  <p>The app is not directed to children and is operated only by the adult channel owner.</p>
+
+  <h2>11. Changes and contact</h2>
+  <p>We will update this page if the app's data practices change. Questions can be sent through the
+  <a href="https://github.com/11CHAIN/11chain.github.io/issues">issue tracker for this website</a>.</p>
+</main>
+<footer><a href="./">Home</a> · <a href="terms.html">Terms of Service</a></footer>
+</body>
+</html>
